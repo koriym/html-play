@@ -8,4 +8,4 @@ Programmes created with [Claude 3.5 Sonnet Artifacts](https://www.anthropic.com/
 
  - [Solar System Simulator](CosmicShield.md) - Explore how Jupiter and the Sun protect Earth! Watch asteroids dodge and weave through our cosmic defense system in this interactive 3D simulator. Can you spot the next near miss?
 
-- [Tilkoro](https://koriym.github.io/html-play/tilkoro.html) - Tilt the whole stage, not the ball! Ride a train, a Ferris wheel and a sleigh through the Christmas night of The Nutcracker. Inspired by Marble Madness. Tilt your phone, or use the arrow keys. (Japanese UI, made with Claude Code)
+- [Tilkoro](https://koriym.github.io/html-play/tilkoro.html) - Tilt the whole stage, not the ball! Ride a train, a Ferris wheel and a sleigh through the Christmas night of The Nutcracker. Inspired by Marble Madness. Drag the screen, or use the arrow keys. (Japanese UI, made with Claude Code)
